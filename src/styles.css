@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: white;
+  background: radial-gradient(circle at 20% 0%, #4c1d95 0%, #1a0b2e 55%, #0b0614 100%) fixed;
+  font-family: ui-rounded, 'SF Pro Rounded', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
