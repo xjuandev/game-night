@@ -58,3 +58,7 @@ npm start
 ## AI assistance
 
 This project is built with the help of Claude Code (Anthropic). Every change is reviewed before it is committed.
+
+## License
+
+[MIT](LICENSE) © 2026 xjuandev. Use it for anything; just keep the copyright notice and credit this project.
